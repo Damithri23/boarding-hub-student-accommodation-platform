@@ -69,6 +69,12 @@ Key activities included:
 
 The following diagrams illustrate the system workflows and project planning activities.
 
+### UML Use Case Diagram
+
+The UML Use Case Diagram illustrates the interactions between the main system actors — Students, Landlords, and Administrators — and the key functionalities provided by the proposed Boarding Hub platform.
+
+![UML Use Case Diagram](screenshots/use-case-diagram.png)
+
 ### Hierarchical Task Analysis (HTA)
 
 **Student Room Search and Booking**
