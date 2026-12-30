@@ -120,6 +120,7 @@ boarding-hub-student-accommodation-platform/
 │   └── Boarding_Hub_Project_Report.pdf
 │
 ├── screenshots/
+│   ├── use-case-diagram.png
 │   ├── hta-student-room-search-booking.png
 │   ├── hta-landlord-listing-management.png
 │   ├── wbs-student-room-search-booking.png
